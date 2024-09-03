@@ -8,9 +8,15 @@ https://en.wikipedia.org/wiki/Python_(programming_language)
 * https://peps.python.org/pep-0008/
 
 ## IDEs
-* https://code.visualstudio.com/download
-* https://docs.python.org/3/library/idle.html
-* https://www.onlinegdb.com/
+* [Visual Studio Code](https://code.visualstudio.com/download)
+* [Python in Visual Studio Code](https://code.visualstudio.com/docs/languages/python)
+* [Python IDLE](https://docs.python.org/3/library/idle.html)
+* [Online GDB](https://www.onlinegdb.com/)
+* [Anaconda/Jupyter](https://www.anaconda.com/download)
+* [Ten Best Python IDE and Code Editors for Windows (2024)](https://www.guru99.com/python-ide-code-editor.html)
+* [20 Most Popular Python IDEs in 2024: Code Like a Pro](https://www.simplilearn.com/tutorials/python-tutorial/python-ide)
+* [Best IDE for Python of 2024](https://www.techradar.com/best/best-ide-for-python)
+
 
 ## Online Education
 * https://www.w3schools.com/python/
