@@ -15,8 +15,8 @@ Hello, world!!! This is a python script.
 This simple script introduces the dev to writing to standard output in the terminal.
 
 ### Details
-* 1. * On line 1, we see the single-line comment character `#`.
-* 2. * On line 3, we see printing to the stdout using `print()`.
+* On line 1, we see the single-line comment character `#`.
+* On line 3, we see printing to the stdout using `print()`.
 
 ## stdout.py
 ```
