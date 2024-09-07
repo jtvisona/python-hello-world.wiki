@@ -96,23 +96,25 @@ This script imports the functionality of the random module and generates an inte
 ```
 1	a = 75
 2	b = 20
-3	print( f'{a}/{b} =', a/b )
-4	print( f'{a}//{b} =', a//b )
-5	print( f'{a}%{b} =', a%b )
-6	print( 'round(22/7,4) =', round( 22/7,4 ) )
+3	print( f'{a}/{b} =', a/b )   # division
+4	print( f'{a}//{b} =', a//b ) # integer division
+5	print( f'{a}%{b} =', a%b )   # modulo division
+6	print( 'round(22/7,4) =', round( 22/7, 4 ) ) # expression, number of decimal places
 ```
 
 ### Output
 ```
-
-
+75/20 = 3.75
+75//20 = 3
+75%20 = 15
+round(22/7,4) = 3.1429
 ```
 ### Explanation
+This script shows off some basic math operations including division, interger division, modulo division, and rounding.
 
 ### Details
-*
+* Line 3 introduces the f-string which is a string that includes formatting information, particularly variables which are included in curly braces. 
 ---
-Embedded lines in md.
 ## range_and_mod.py
 ### Source
 ```
@@ -132,27 +134,21 @@ Embedded lines in md.
 14	    if( (each+5)%10 == 0 ):
 15	        print(each, end=" ")
 16	print()
-17	
-18	# import <module> as alias
-19	# alias.f()
-20	
-21	#True, False
-22	#break, continue, pass
-23	
-24	
 ```
 
 ### Output
 ```
-
-
+10 15 20 25 30 35 40 45 50 55 60 65 70 75 80 85 90 95 100 
+10 20 30 40 50 60 70 80 90 100
+15 25 35 45 55 65 75 85 95
 ```
 ### Explanation
+This script introduces the for and the range constructs. The range construct provides a set of integers optionally starting with the first value, ending with 1 less than the second value, and optionally specifying the step size.
 
 ### Details
-*
+* Line 9 ensures that only multiples of 10 are selected.
+* Line 14 ensures that only multiples of 5 ending with 5 are selected.
 ---
-Embedded lines in md.
 ## simple_savings.py
 ### Source
 ```
