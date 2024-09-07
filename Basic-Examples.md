@@ -55,7 +55,7 @@ This is a sample message.
 len(hr) =  9
 ```
 ### Explanation
-This script 
+This script shows some basic uses of `print()` and how to alter the end of what is printed to stdout. String concatenation with the concatenation operator `+` is provided. The `len()` function is introduced as a way of determining how long strings are.
 
 ### Details
 * Line 2 introduces the escape sequence `\n` which is the newline.
