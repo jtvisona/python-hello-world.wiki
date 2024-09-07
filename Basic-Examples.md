@@ -184,7 +184,80 @@ Embedded lines in md.
 ### Details
 *
 ---
-Embedded lines in md.
+
 ## if_elif_else.py
+### Source
+```
+1	
+2	# import <module> as alias
+3	# alias.f()
+4	
+5	flagT = True
+6	flagF = False
+7	
+8	for each in range( 15 ):
+9	    print( f"{each}: ", end="" )
+10	    if each < 6:
+11	        print( f"*{each}*", end=" " )
+12	    elif each == 6:
+13	        pass
+14	    elif each == 7:
+15	        print( f"*{each}*", end=" " )
+16	    elif each == 8:
+17	        continue
+18	    elif each > 8 and each < 11:
+19	        print( f"*{each}*", end=" " )
+20	    else:
+21	        break
+```
+
+### Output
+```
+
+
+```
+### Explanation
+
+### Details
+*
+---
+
 
 ## basic_procs.py
+### Source
+```
+1	# Note the implicit type declarations
+2	def sum1( addened, adder ):
+3	    return addened + adder
+4	
+5	# Note this has explicit type declarations
+6	def sum2( addened:int, adder:int ) -> int:
+7	    return addened + adder
+8	
+9	# Note the return of a pair
+10	def swap( value1, value2 ):
+11	    return value2, value1
+12	
+13	def main():
+14	    value1 = 1
+15	    value2 = 100
+16	    print( f"{value1}, {value2} = ", sum1( value1, value2 ) )
+17	    print( f"{value1}, {value2} = ", sum2( value1, value2 ) )
+18	    value1,value2 = swap( value1, value2 ) # written to make return explicit
+19	    print( f"{value1}, {value2} = ", value1, value2 )
+20	
+21	# if this module is called first, call the main function
+22	if __name__ == "__main__":
+23	    main()
+```
+
+### Output
+```
+
+
+```
+### Explanation
+
+### Details
+*
+---
