@@ -19,6 +19,7 @@ This simple script introduces the dev to writing to standard output in the termi
 * On line 3, we see printing to the stdout using `print()`.
 
 ## stdout.py
+### Source
 ```
 1	# strings
 2	msg = "This is a sample message.\n"
@@ -39,13 +40,151 @@ This simple script introduces the dev to writing to standard output in the termi
 17	print()
 18	print( "len(hr) = ", hr )
 ```
+
+### Output
+```
+
+
+```
 ### Explanation
 
 ### Details
+*
+---
+Embedded lines in md.
 
 ## random_ex.py
+### Source
+```
+1	# Create a number at random
+2	import random
+3	temp_number = random.randint( 1, 1000 )
+4	print( temp_number,end=" ∈ " )
+5	
+6	# Determine which segment of the number line the integer is on
+7	if temp_number >= 10 and temp_number <= 100:
+8	    print( "[10,100]" )
+9	elif temp_number < 10:
+10	    print( "(NegInf,10)" )
+11	else:
+12	    print( "(100,PosInf)" )
+13	
+```
+
+### Output
+```
+
+
+```
+### Explanation
+
+### Details
+*
+---
+Embedded lines in md.
 ## math_ex.py
+### Source
+```
+1	a = 75
+2	b = 20
+3	print( f'{a}/{b} =', a/b )
+4	print( f'{a}//{b} =', a//b )
+5	print( f'{a}%{b} =', a%b )
+6	print( 'round(22/7,4) =', round( 22/7,4 ) )
+```
+
+### Output
+```
+
+
+```
+### Explanation
+
+### Details
+*
+---
+Embedded lines in md.
 ## range_and_mod.py
+### Source
+```
+1	
+2	# 10 to 100 by 5's
+3	for each in range(10,101,5):
+4	    print(each, end=" ")
+5	print()
+6	
+7	# 10 to 90 
+8	for each in range(10,101,5):
+9	    if( each%10 == 0 ):
+10	        print(each, end=" ")
+11	print()
+12	
+13	for each in range(10,101,5):
+14	    if( (each+5)%10 == 0 ):
+15	        print(each, end=" ")
+16	print()
+17	
+18	# import <module> as alias
+19	# alias.f()
+20	
+21	#True, False
+22	#break, continue, pass
+23	
+24	
+```
+
+### Output
+```
+
+
+```
+### Explanation
+
+### Details
+*
+---
+Embedded lines in md.
 ## simple_savings.py
+### Source
+```
+1	import locale
+2	
+3	# set the locale for use in currency formatting
+4	locale.setlocale(locale.LC_ALL, 'en_US')
+5	
+6	# No splash screen yet!
+7	print("This is a application that does a financial calculation")
+8	print()
+9	
+10	user_input = "y"
+11	while user_input.lower() == "y":
+12	    # get input from the user
+13	    savings_amount = float(input("Enter a monthly savings amount:\t$"))
+14	
+15	    # show sum for next 12 months
+16	    for i in range(1,13):
+17	        # format and display the result
+18	        print(f"Savings at {i} month(s):",end="")
+19	        print( "\t" + locale.currency(i * savings_amount, grouping=True) )
+20	
+21	    # see if the user wants to continue
+22	    user_input = input("Show differenat amount? (y/n): ")
+23	    print()
+24	
+25	print("Thanks!")
+```
+
+### Output
+```
+
+
+```
+### Explanation
+
+### Details
+*
+---
+Embedded lines in md.
 ## if_elif_else.py
+
 ## basic_procs.py
