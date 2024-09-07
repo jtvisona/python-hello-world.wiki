@@ -12,7 +12,7 @@
 Hello, world!!! This is a python script.
 ```
 ### Explanation
-This simple script introduces the dev to writing to standard output in the terminal.
+This simple script introduces the dev to writing to standard output in the terminal. This program, is of course, the classic introduction to a language.
 
 ### Details
 * On line 1, we see the single-line comment character `#`.
@@ -38,21 +38,32 @@ This simple script introduces the dev to writing to standard output in the termi
 15	
 16	# use the length function to measure strings
 17	print()
-18	print( "len(hr) = ", hr )
+18	print( "len(hr) = ", len( hr ) )
 ```
 
 ### Output
 ```
+--------
+This is a sample message.
+--------
 
+--------
+ This is a sample message.
+ --------
+<END>
 
+len(hr) =  9
 ```
 ### Explanation
+This script 
 
 ### Details
-*
+* Line 2 introduces the escape sequence `\n` which is the newline.
+* Lines 6-8 introduce block comments. One can also use `'''` in lieu of `"""`.
+* Line 11 shows that `+` can be used to concatenate strings.
+* Line 14 shows `print(<string>,end="")` can be used to specify an alternative string to `\n` that is usually used to terminate the printed string. Note that the `print(<string1>,<string2>)` results in a space being placed between the strings.
+* Line 18 uses `len(<string>)` which provides the length of a string.
 ---
-Embedded lines in md.
-
 ## random_ex.py
 ### Source
 ```
