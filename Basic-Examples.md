@@ -70,7 +70,7 @@ This script shows some basic uses of `print()` and how to alter the end of what 
 1	# Create a number at random
 2	import random
 3	temp_number = random.randint( 1, 1000 )
-4	print( temp_number,end=" ∈ " )
+4	print( temp_number, end=" ∈ " )
 5	
 6	# Determine which segment of the number line the integer is on
 7	if temp_number >= 10 and temp_number <= 100:
@@ -79,20 +79,18 @@ This script shows some basic uses of `print()` and how to alter the end of what 
 10	    print( "(NegInf,10)" )
 11	else:
 12	    print( "(100,PosInf)" )
-13	
 ```
 
 ### Output
 ```
-
-
+389 ∈ (100,PosInf)
 ```
 ### Explanation
-
+This script imports the functionality of the random module and generates an integer from 1 to 1000 using `random.randint()`. Next, the control flow of the application is determined by the if-elif-else construct to decide which of three intervals contains. the randomly generated number.
 ### Details
-*
+* Line 2 introduces the import keyword for linking to additional modules.
+* Line 7 also contains the and keyword in the conditional predicate.
 ---
-Embedded lines in md.
 ## math_ex.py
 ### Source
 ```
